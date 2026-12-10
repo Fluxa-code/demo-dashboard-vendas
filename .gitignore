@@ -1,0 +1,5 @@
+# banco SQLite é recriado a partir dos CSVs (python banco.py ou ao abrir o app)
+dados/aurora.db
+__pycache__/
+.venv/
+venv/

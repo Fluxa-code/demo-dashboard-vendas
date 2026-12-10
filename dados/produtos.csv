@@ -1,0 +1,37 @@
+id_produto,sku,produto,categoria,preco_lista,custo_unitario
+P001,AUR-COZ-001,Jogo de Panelas Antiaderente 5 pçs,Cozinha,389.9,202.75
+P002,AUR-COZ-002,Conjunto de Facas Inox 6 pçs,Cozinha,149.9,67.46
+P003,AUR-COZ-003,Tábua de Corte Bambu Grande,Cozinha,69.9,26.56
+P004,AUR-COZ-004,Jogo de Pratos Cerâmica 12 pçs,Cozinha,249.9,119.95
+P005,AUR-COZ-005,Kit Potes Herméticos Vidro 10 pçs,Cozinha,129.9,57.16
+P006,AUR-COZ-006,Garrafa Térmica 1L Inox,Cozinha,89.9,36.86
+P007,AUR-COZ-007,Jogo de Taças Cristal 6 pçs,Cozinha,159.9,75.15
+P008,AUR-CAM-008,Jogo de Lençol Queen 200 fios,Cama e Banho,219.9,101.15
+P009,AUR-CAM-009,Edredom Casal Dupla Face,Cama e Banho,279.9,139.95
+P010,AUR-CAM-010,Kit Toalhas de Banho 4 pçs,Cama e Banho,139.9,58.76
+P011,AUR-CAM-011,Travesseiro Viscoelástico,Cama e Banho,119.9,47.96
+P012,AUR-CAM-012,Manta Sofá Tricô,Cama e Banho,99.9,38.96
+P013,AUR-CAM-013,Roupão Adulto Algodão,Cama e Banho,159.9,71.96
+P014,AUR-DEC-014,Vaso Cerâmica Artesanal,Decoração,89.9,29.67
+P015,AUR-DEC-015,Quadro Decorativo 60x40,Decoração,129.9,38.97
+P016,AUR-DEC-016,Espelho Redondo Moldura Dourada,Decoração,299.9,125.96
+P017,AUR-DEC-017,Kit Almofadas Decorativas 4 un.,Decoração,149.9,53.96
+P018,AUR-DEC-018,Vela Aromática Pote Vidro,Decoração,49.9,13.97
+P019,AUR-DEC-019,"Tapete Sala 2x1,5 m",Decoração,349.9,171.45
+P020,AUR-ORG-020,Organizador Gavetas 6 divisórias,Organização,59.9,22.16
+P021,AUR-ORG-021,Cesto Roupa Fibra Natural,Organização,119.9,47.96
+P022,AUR-ORG-022,Kit Caixas Organizadoras 3 un.,Organização,89.9,34.16
+P023,AUR-ORG-023,Sapateira Vertical 10 pares,Organização,139.9,62.96
+P024,AUR-ORG-024,Cabideiro de Chão Madeira,Organização,199.9,93.95
+P025,AUR-ILU-025,Luminária de Mesa Articulada,Iluminação,159.9,70.36
+P026,AUR-ILU-026,Pendente Industrial Preto,Iluminação,189.9,87.35
+P027,AUR-ILU-027,Fita LED 5 m RGB Wi-Fi,Iluminação,99.9,39.96
+P028,AUR-ILU-028,Abajur Cúpula Linho,Iluminação,139.9,60.16
+P029,AUR-ILU-029,Cordão de Luz Varal 10 m,Iluminação,59.9,20.96
+P030,AUR-ELE-030,Air Fryer 4L Digital,Eletroportáteis,449.9,296.93
+P031,AUR-ELE-031,Liquidificador 1200W,Eletroportáteis,229.9,144.84
+P032,AUR-ELE-032,Cafeteira Elétrica 30 xícaras,Eletroportáteis,159.9,97.54
+P033,AUR-ELE-033,Mixer 3 em 1,Eletroportáteis,199.9,123.94
+P034,AUR-ELE-034,"Chaleira Elétrica Inox 1,8L",Eletroportáteis,129.9,77.94
+P035,AUR-ELE-035,Sanduicheira Grill,Eletroportáteis,119.9,73.14
+P036,AUR-ELE-036,Aspirador Vertical 2 em 1,Eletroportáteis,399.9,259.94
