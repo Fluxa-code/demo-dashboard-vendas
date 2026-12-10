@@ -4,6 +4,8 @@
 
 Demo de portfólio da **Fluxa Code** que representa o pacote **Dashboard Gestão (Padrão)**: painel de 3 páginas, até 15 indicadores, filtros cruzados, script de tratamento em Python/SQL e dicionário de indicadores.
 
+**▶ Demo ao vivo:** https://demo-dashboard-vendas-68b2fru6ab9zbjxdp99mve.streamlit.app/ · **Código:** https://github.com/Fluxa-code/demo-dashboard-vendas
+
 ![Visão geral](screenshots/01-visao-geral.png)
 
 ---
